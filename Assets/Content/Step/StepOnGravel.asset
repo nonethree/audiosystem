@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94063fb7e0e208447a5728b63c5e01b9, type: 3}
+  m_Name: StepOnGravel
+  m_EditorClassIdentifier: 
+  cooldown: 0.1
+  oneShot: 1
+  sourceSettings:
+    output: {fileID: 0}
+    mute: 0
+    bypassEffects: 0
+    bypassListenerEffects: 0
+    bypassReverbZones: 0
+    loop: 0
+    priority: 128
+    volume: 0.8
+    pitch: 1
+    panStereo: 0
+    doppler: 1
+    spread: 0
+    spatialBlend: 1
+    reverbZoneMix: 1
+    minDistance: 1
+    maxDistance: 25
+  modulatePitch: 1
+  minPitch: 0.95
+  maxPitch: 1.05
+  modulateVolume: 1
+  minVolumeScale: 0.85
+  maxVolumeScale: 1
+  isLoopPiece: 0
+  startPiece: 1
+  endPiece: 2
+  randomizeStart: 0
+  fadeIn: 0
+  fadeOut: 0
+  useAudioSourcePrefab: 0
+  audioSourcePrefab: {fileID: 0}
+  playlist:
+  - clip: {fileID: 8300000, guid: fd5e6c3f407f95d41a6326f7d15323ee, type: 3}
+    weight: 1
+  - clip: {fileID: 8300000, guid: 21bc5b95a86a1fd4cb70ce5364454cd7, type: 3}
+    weight: 1
+  - clip: {fileID: 8300000, guid: 802e5199fbe70fa4c8d2ac2a04dac96e, type: 3}
+    weight: 1
+  - clip: {fileID: 8300000, guid: 15133293d41d54148bb64872e8af41f8, type: 3}
+    weight: 1
+  - clip: {fileID: 8300000, guid: d468c458f2367d84abc737dc302a62b4, type: 3}
+    weight: 1
+  - clip: {fileID: 8300000, guid: 513404c70ca0f7b41b503445e9558788, type: 3}
+    weight: 1
+  - clip: {fileID: 8300000, guid: 53a59826192ad6c47a620cc3ebd7ffd5, type: 3}
+    weight: 1
+  - clip: {fileID: 8300000, guid: e5214ae19415ebf4ca16ebe2a71a0619, type: 3}
+    weight: 1
+  - clip: {fileID: 8300000, guid: f34bc246d5774f74f954fb8c10476e72, type: 3}
+    weight: 1
+  - clip: {fileID: 8300000, guid: 852a7bbc9926f0b478a88c60417d86e0, type: 3}
+    weight: 1
